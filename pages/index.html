@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>index</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  </head>
+  <body>
+    <%- include('./layout/header'); -%>
+    <!-- 先觀察設計稿 -->
+
+    <main>
+      <section class="container">
+        <ul class="header-list row flex-md-nowrap">
+          <li class="col-md-2 bg-primary-200">
+            <a href="products.html" class="py-12">商品列表</a>
+          </li>
+          <li class="col-md-2 bg-primary-100">
+            <a href="story.html" class="py-12">品牌故事</a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="head-banner" data-aos="flip-left" data-aos-duration="5000">
+        <div class="content-wrapper">
+          <h3
+            class="mb-48 mb-md-32 display-1 h2-md text-white d-flex flex-column"
+          >
+            <span class="mb-16 mb-md-8">URBNSTEP</span>
+            <span class="h3">Your Step, Your Statement</span>
+          </h3>
+          <button class="btn btn-primary">立即選購</button>
+        </div>
+      </section>
+
+      <section class="py-64 py-md-40">
+        <div class="container" data-aos="zoom-in" data-aos-duration="1000">
+          <div class="newArrival">
+            <div class="newArrival-text mb-32 mb-md-24">
+              <h2 class="display-2 h2-md mb-12 mb-md-8">New Arrival</h2>
+              <h2 class="h2">新品上市</h2>
+            </div>
+            <div class="row">
+              <div class="col-6 col-md-2 mb-40">
+                <div class="newArrival-Card">
+                  <img 
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/new-1.png?raw=true"
+                    alt="newArrival 衣服一"
+                  />
+                  <h5 class="h5 h6-md">Monoverse</h5>
+                  <p class="md">NT$3,600</p>
+                </div>
+              </div>
+              <div class="col-6 col-md-2 mb-40">
+                <div class="newArrival-Card">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/new-2.png?raw=true"
+                    alt="newArrival 衣服二"
+                  />
+                  <h5 class="h5 h6-md">PLATFORM 404</h5>
+                  <p class="md">NT$2,600</p>
+                </div>
+              </div>
+              <div class="col-6 col-md-2">
+                <div class="newArrival-Card">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/new-3.png?raw=true"
+                    alt="newArrival 衣服三"
+                  />
+                  <h5 class="h5 h6-md">URBN Force</h5>
+                  <p class="md">NT$3,200</p>
+                </div>
+              </div>
+              <div class="col-6 col-md-2">
+                <div class="newArrival-Card">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/new-4.png?raw=true"
+                    alt="newArrival 衣服四"
+                  />
+                  <h5 class="h5 h6-md">Mode90</h5>
+                  <p class="md">NT$4,000</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-64 py-md-40" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="5000" data-aos-anchor-placement="bottom-top">
+        <div class="container">
+          <h3 class="h2 h4-md mb-16">熱銷補貨</h3>
+          <div class="row flex-md-nowrap overflow-x-md-auto product-md-row">
+            <div class="col-3 product-md-col">
+              <div class="product">
+                <span class="product-text">人氣 No.1</span>
+                <img
+                  src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-3.png?raw=true"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="col-3 product-md-col">
+              <div class="product">
+                <span class="product-text">人氣 No.1</span>
+                <img
+                  src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product.png?raw=true"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="col-3 product-md-col">
+              <div class="product">
+                <span class="product-text">人氣 No.1</span>
+                <img
+                  src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-6.png?raw=true"
+                  alt=""
+                />
+              </div>
+            </div>
+            <div class="col-3 product-md-col">
+              <div class="product">
+                <span class="product-text">人氣 No.1</span>
+                <img
+                  src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-4.png?raw=true"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-48 py-md-24">
+        <div class="banner">
+          <h3
+            class="display-2 h2-md text-white mb-16 d-md-flex flex-md-column gap-8"
+          >
+            <span>URBNSTEP</span>
+            <span class="h1 h3-md text-primary-300 px-24">x</span>
+            <span>Kevin Chen</span>
+          </h3>
+          <h3 class="h2 h4-md mb-32 mb-md-24 text-white">跨界聯名，限量發售</h3>
+          <p
+            class="text-lg text-md-md text-neutral-500 mb-48 flex d-md-flex flex-md-column gap-4"
+          >
+            <span>新銳漫畫家 Kevin Chen 親自操刀設計</span>
+            <span class="d-md-none">，</span>
+            <span>街頭能量全面引爆！</span>
+          </p>
+          <button class="btn btn-primary">立即搶購</button>
+          <img
+            src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/6d666caf369e2de99b649ce9fc967d13e36f30b5/2025-week3-4/star.svg"
+            alt="star"
+            class="star-img"
+          />
+          <img
+            src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/6d666caf369e2de99b649ce9fc967d13e36f30b5/2025-week3-4/sparkle.svg"
+            alt="sparkle"
+            class="sparkle-img"
+          />
+        </div>
+      </section>
+
+      <section class="py-64 py-md-40"  data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000" data-aos-anchor-placement="bottom-bottom">
+        <div class="container">
+          <h3 class="h2 h4-md mb-16">依系列選購</h3>
+          <div class="row">
+            <div class="col-3 col-md-2 mb-12">
+              <div class="category">
+                <img
+                  src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-6.png?raw=true"
+                  alt=""
+                />
+                <div class="category-text">
+                  <h4 class="h3 h6-md mb-8">URBN RUNNER</h4>
+                  <p class="h4 h6-md">慢跑系列</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-3 col-md-2 mb-12">
+              <div class="category">
+                <img
+                  src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/product-11.png?raw=true"
+                  alt=""
+                />
+                <div class="category-text">
+                  <h4 class="h3 h6-md mb-8">STREETMODE</h4>
+                  <p class="h4 h6-md">滑板系列</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-3 col-md-2">
+              <div class="category">
+                <img
+                  src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week2/product-9.png?raw=true"
+                  alt=""
+                />
+                <div class="category-text">
+                  <h4 class="h3 h6-md mb-8">CHUNK DISTRICT</h4>
+                  <p class="h4 h6-md">厚底系列</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-3 col-md-2">
+              <div class="category">
+                <img
+                  src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/product-10.png?raw=true"
+                  alt=""
+                />
+                <div class="category-text">
+                  <h4 class="h3 h6-md mb-8">COLLAB ZONE</h4>
+                  <p class="h4 h6-md">聯名企劃</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-64 mb-48 mb-md-24" data-aos="flip-left" data-aos-duration="5000"> 
+        <div class="container">
+          <h3 class="h2 mb-16">穿搭靈感</h3>
+          <div class="inspiration-row overflow-x-md-auto">
+            <div class="inspiration-col-4">
+              <div class="inspiration-row">
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-1.png?raw=true"
+                    alt="穿搭靈感1"
+                  />
+                </div>
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-2.png?raw=true"
+                    alt="穿搭靈感2"
+                  />
+                </div>
+                <div class="inspiration-col-12">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-3.png?raw=true"
+                    alt="穿搭靈感3"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="inspiration-col-4">
+              <div class="inspiration-row">
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-4.png?raw=true"
+                    alt="穿搭靈感4"
+                  />
+                </div>
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-5.png?raw=true"
+                    alt="穿搭靈感5"
+                  />
+                </div>
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-6.png?raw=true"
+                    alt="穿搭靈感6"
+                  />
+                </div>
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-7.png?raw=true"
+                    alt="穿搭靈感7"
+                  />
+                </div>
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-8.png?raw=true"
+                    alt="穿搭靈感8"
+                  />
+                </div>
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-9.png?raw=true"
+                    alt="穿搭靈感9"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="inspiration-col-4">
+              <div class="inspiration-row">
+                <div class="inspiration-col-12">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-10.png?raw=true"
+                    alt="穿搭靈感10"
+                  />
+                </div>
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-11.png?raw=true"
+                    alt="穿搭靈感11"
+                  />
+                </div>
+                <div class="inspiration-col-6">
+                  <img
+                    src="https://github.com/hexschool/2022-web-layout-training/blob/main/2025-week3-4/inspiration-12.png?raw=true"
+                    alt="穿搭靈感12"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <%- include('./layout/footer'); -%>
+
+    <script type="module" src="../main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
